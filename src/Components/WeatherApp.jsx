@@ -18,7 +18,7 @@ const WeatherApp = () => {
         
         setLoading(true)
 
-        fetch(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${cityName}`)
+        fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${cityName}`)
         .then((response)=>{
             if(response.ok){
                 return response.json()
